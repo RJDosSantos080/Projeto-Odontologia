@@ -1283,6 +1283,10 @@ img {
         width: 100%;
         padding: 5px 0 20px
     }
+
+    .descricao-contato {
+        max-width: 300px
+    }
 }
 
 @media(max-width: 1025px) {
@@ -1527,6 +1531,10 @@ img {
         max-width: 100%;
         margin: 5px 0 0
     }
+
+    .descricao-contato {
+        max-width: 400px
+    }
 }
 
     @media(max-width:1025px) {
@@ -1534,6 +1542,13 @@ img {
         font-size: 1rem
     }
 }
+
+    @media (max-width: 932px){
+        .descricao-contato {
+        max-width: 600px
+    }
+    }
+
 
 @media (max-width: 898px) {
     .corpo-nav ul {
